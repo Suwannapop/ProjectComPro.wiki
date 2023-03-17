@@ -28,3 +28,6 @@
 4. 650612085 - ธิฆัมพร ลักษณะโภคิน
 5. 650612100 - ศุภกร สุวรรณภพ
 6. 650612101 - สันต์ทศน์ เขียวอุบล
+
+## Presentation
+https://www.canva.com/design/DAFdVVXE_to/MySXE77TwoTl-qXGAbbebw/edit?utm_content=DAFdVVXE_to&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
