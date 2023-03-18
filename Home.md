@@ -10,20 +10,11 @@
 
 
 
-<br>ต้นข้าว - เช็กยอดเงิน
-<br>ต้น - โอน
-<br>ก๋อง - UI
-<br>มาร์ท - ถอน
-<br>ฟิต - ฝาก
-<br>ปอ - เมเนเจอร์
+## program interface
+![image](https://user-images.githubusercontent.com/120199524/226093652-454ac55c-ff50-4e8f-a91b-762087a57ba3.png) 
+![image](https://user-images.githubusercontent.com/120199524/226093694-f87b09fb-6418-4424-b454-62dac86abf71.png)
 
-## Team
-1. 650612077 - ก๋อง กันใจ
-2. 650612079 - กิตติวัฒน์ ยะสารวรรณ
-3. 650612080 - ชนัญชิดา ถาวรวงค์
-4. 650612085 - ธิฆัมพร ลักษณะโภคิน
-5. 650612100 - ศุภกร สุวรรณภพ
-6. 650612101 - สันต์ทศน์ เขียวอุบล
+![image](https://user-images.githubusercontent.com/120199524/226091821-bdfa21cf-a539-4bec-8eac-68ad5f2d1bfa.png)
 
 ## Presentation
 https://www.canva.com/design/DAFdVVXE_to/MySXE77TwoTl-qXGAbbebw/edit?utm_content=DAFdVVXE_to&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
