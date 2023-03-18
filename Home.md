@@ -1,17 +1,13 @@
 # Project Computer Programming
 
-## program progression
+## program flow
 
-- log in
-> ให้กรอกบัญชีกับรหัสผ่าน
-> สร้างบัญชีในกรณีที่ไม่มีบัญชี
-- menu
-> มีเมนูให้เลือก โอน ฝาก ถอน
-<br>โอน 
-<br>ถอน
-<br>เช็คยอดเงิน 
-<br>ฝาก 
-<br>บัญชี[เลขบัญชี ชื่อ รหัส]
+
+![image](https://user-images.githubusercontent.com/120199524/226093315-014995b4-5375-4a59-ae86-08deeb177296.png)
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
 
 
 <br>ต้นข้าว - เช็กยอดเงิน
